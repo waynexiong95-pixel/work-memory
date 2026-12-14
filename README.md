@@ -1,0 +1,31 @@
+# WorkMemory · 长期工作记忆
+
+让新会话从上次停下的地方继续。记录人、关系、决定和依据，而不是把全部聊天交给下一个模型。
+
+[English](README_EN.md) · [使用说明](skills/work-memory/README.md) · [开工卡](skills/work-memory/references/start.md) · [复盘卡](skills/work-memory/references/review.md)
+
+**[下载 v1.0.0 安装包](https://github.com/waynexiong95-pixel/work-memory/releases/download/v1.0.0/work-memory-v1.0.0.zip)** · [客户端接入与六层验收](docs/guide.md) · [空白模板](templates/start.md) · [虚构示例](examples/exhibition.md) · [更新记录](CHANGELOG.md) · [MIT](LICENSE)
+
+## 一句话，试试能不能接上
+
+> “接着上次那份手册，跟小林说两句。”
+
+如果档案里最后一条反馈是“封面日期待场馆确认”，合格的助手应该找到那条反馈和对应版本，帮你起草一条平级沟通消息，而不是声称日期已改、文件已送印。
+
+## 从一件真实工作开始
+
+下载并解压，取出 `work-memory` 文件夹。只用 Markdown 就能开始；Python 仅用于可选的链接检查。
+
+把 [work-memory](skills/work-memory/) 目录交给有权读本地资料的助手，或将其复制到项目的 `.claude/skills/` 下。检查客户端是否已识别；不能自动加载就手动指定 [SKILL.md](skills/work-memory/SKILL.md)。
+
+> 按这个 Skill 帮我接一个真实项目。先了解我最不想反复解释什么，给出最小方案，不搬文件。
+
+日常直接提出需求。重要工作结束时说“留四行接手点，先给我看”。定期说“按初心复盘，指出最影响工作的三处偏差，不改文件”。
+
+## 怎么判断它有没有用？
+
+新开会话，不给旧聊天：能否认出相关人员、理解协作边界、记得最后反馈、追溯当时选择、接续正确版本、预见受影响的材料？以真实任务检验，没测过就不算通过。
+
+## 隐私边界
+
+仓库仅放通用方法、虚构示例和可选的只读检查工具。将真实档案留在另一个私有工作区，切勿提交个人记录、凭据、原始对话和审计结果。模型是否联网取决于实际客户端；本地文件不等于离线处理。此技能不提供后台监听或云同步。

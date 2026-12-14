@@ -1,0 +1,24 @@
+# Release repository: stage only reviewed generic sources by default.
+*
+!/.gitignore
+!/README.md
+!/README_EN.md
+!/LICENSE
+!/CHANGELOG.md
+!/docs/
+!/docs/guide.md
+!/templates/
+!/templates/start.md
+!/examples/
+!/examples/exhibition.md
+!/tests/
+!/tests/test_links.py
+!/skills/
+!/skills/work-memory/
+!/skills/work-memory/README.md
+!/skills/work-memory/SKILL.md
+!/skills/work-memory/references/
+!/skills/work-memory/references/start.md
+!/skills/work-memory/references/review.md
+!/skills/work-memory/scripts/
+!/skills/work-memory/scripts/check_links.py
