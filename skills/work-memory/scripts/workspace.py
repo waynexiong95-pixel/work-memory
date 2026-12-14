@@ -11,7 +11,7 @@ import uuid
 HOME = Path(__file__).resolve().parents[1]
 CONFIG = '.workmemory/workspace.json'
 ENTRIES = ('AGENTS.md', 'CLAUDE.md', 'GEMINI.md')
-VERSION = '1.1.0-local.1'
+VERSION = '1.1.0-beta.1'
 
 
 def asset(name):

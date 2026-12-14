@@ -6,6 +6,16 @@
 
 **[下载 v1.0.0 安装包](https://github.com/waynexiong95-pixel/work-memory/releases/download/v1.0.0/work-memory-v1.0.0.zip)** · [客户端接入与六层验收](docs/guide.md) · [空白模板](templates/start.md) · [虚构示例](examples/exhibition.md) · [更新记录](CHANGELOG.md) · [MIT](LICENSE)
 
+## 公开试用 · v1.1.0-beta.1
+
+[普通用户下载 Starter](https://github.com/waynexiong95-pixel/work-memory/releases/download/v1.1.0-beta.1/work-memory-starter-v1.1.0-beta.1.zip) · [只下载 Skill](https://github.com/waynexiong95-pixel/work-memory/releases/download/v1.1.0-beta.1/work-memory-skill-v1.1.0-beta.1.zip)
+
+解压 Starter，单独打开 `01_演示工作区`，新开会话问下方那句话。若入口没有自动加载，手动指定工作区导航。无需 Python 或 Git。轻量版用一张项目卡，标准版拆成六册；旧目录仅支持无冲突挂接。先用虚构资料，勿在唯一业务副本上试验。
+
+[创建与检查](skills/work-memory/references/workspace.md) · [可选本地 Git 快照](skills/work-memory/references/history.md) · [贡献](CONTRIBUTING.md) · [隐私](SECURITY.md) · [规划](ROADMAP.md)
+
+只复制技能目录也能创建工作区。历史保护默认关闭，明确选定核心 Markdown 后手动保存；恢复须先预览。日常不加载 Git 历史。Python 3.9+ 用于自动建区，Git 2.30+ 仅用于版本保护。Beta 基于 Windows 本地测试，其他平台和客户端仍需验证。
+
 ## 一句话，试试能不能接上
 
 > “接着上次那份手册，跟小林说两句。”

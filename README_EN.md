@@ -1,5 +1,7 @@
 # WorkMemory
 
+**[Public beta 1.1.0-beta.1](https://github.com/waynexiong95-pixel/work-memory/releases/tag/v1.1.0-beta.1)** — download Starter and open only `01_演示工作区` for a fictional handoff, or choose the skill-only ZIP. Lite and Standard workspaces are included. Python 3.9+ enables setup and checks. Opt-in history uses Git 2.30+ in an independent local store. Only explicitly selected Markdown files are snapshotted, without encryption. No automatic saves. Preview single-file recovery before confirming. Test on copies; Windows tested, other platforms and clients unverified. See [security](SECURITY.md) and [contributing](CONTRIBUTING.md).
+
 Pick up a project in a fresh AI session without retelling its history. Keep a short record of working relationships, decisions, evidence and the next step instead of exporting entire chats.
 
 [中文](README.md) · [Skill instructions (Chinese)](skills/work-memory/SKILL.md)

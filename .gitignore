@@ -28,3 +28,15 @@
 !/skills/work-memory/assets/demo.json
 !/skills/work-memory/references/workspace.md
 !/tests/test_workspace.py
+!/tests/test_history.py
+!/skills/work-memory/scripts/history.py
+!/skills/work-memory/references/history.md
+!/CONTRIBUTING.md
+!/SECURITY.md
+!/ROADMAP.md
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/feedback.md
+!/.github/ISSUE_TEMPLATE/bug.md
+!/.github/PULL_REQUEST_TEMPLATE.md
+!/build_beta.py
