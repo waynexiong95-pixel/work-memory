@@ -6,7 +6,9 @@ Pick up a project in a fresh AI session without retelling its history. Keep a sh
 
 [中文](README.md) · [Skill instructions (Chinese)](skills/work-memory/SKILL.md)
 
-[Download v1.0.0](https://github.com/waynexiong95-pixel/work-memory/releases/download/v1.0.0/work-memory-v1.0.0.zip) · [MIT](LICENSE) · [Example (Chinese)](examples/exhibition.md)
+[Recommended: Beta 1 Starter](https://github.com/waynexiong95-pixel/work-memory/releases/download/v1.1.0-beta.1/work-memory-starter-v1.1.0-beta.1.zip) · [MIT](LICENSE) · [Example (Chinese)](examples/exhibition.md)
+
+Keep long-term records, but load only what the task needs. Use local tools to locate records and ask the model to interpret the relevant evidence. No automatic token cap is enforced. [Legacy v1.0.0](https://github.com/waynexiong95-pixel/work-memory/releases/tag/v1.0.0) remains available for compatibility.
 
 Unzip the archive and use the `work-memory` folder. No Python is required for the Markdown workflow. The skill and templates are in Chinese; ask the assistant to respond in your preferred language.
 

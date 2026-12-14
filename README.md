@@ -4,9 +4,7 @@
 
 [English](README_EN.md) · [使用说明](skills/work-memory/README.md) · [开工卡](skills/work-memory/references/start.md) · [复盘卡](skills/work-memory/references/review.md)
 
-**[下载 v1.0.0 安装包](https://github.com/waynexiong95-pixel/work-memory/releases/download/v1.0.0/work-memory-v1.0.0.zip)** · [客户端接入与六层验收](docs/guide.md) · [空白模板](templates/start.md) · [虚构示例](examples/exhibition.md) · [更新记录](CHANGELOG.md) · [MIT](LICENSE)
-
-## 公开试用 · v1.1.0-beta.1
+## 首次使用，推荐 Beta 1 · v1.1.0-beta.1（公开试用）
 
 [普通用户下载 Starter](https://github.com/waynexiong95-pixel/work-memory/releases/download/v1.1.0-beta.1/work-memory-starter-v1.1.0-beta.1.zip) · [只下载 Skill](https://github.com/waynexiong95-pixel/work-memory/releases/download/v1.1.0-beta.1/work-memory-skill-v1.1.0-beta.1.zip)
 
@@ -24,7 +22,7 @@
 
 ## 从一件真实工作开始
 
-下载并解压，取出 `work-memory` 文件夹。只用 Markdown 就能开始；Python 仅用于可选的链接检查。
+使用 Starter 时，把一份空白工作区复制到私有位置；技能目录在 `04_Agent技能/work-memory`。使用独立 Skill 包时，解压即可取得 `work-memory`。
 
 把 [work-memory](skills/work-memory/) 目录交给有权读本地资料的助手，或将其复制到项目的 `.claude/skills/` 下。检查客户端是否已识别；不能自动加载就手动指定 [SKILL.md](skills/work-memory/SKILL.md)。
 
@@ -36,6 +34,16 @@
 
 新开会话，不给旧聊天：能否认出相关人员、理解协作边界、记得最后反馈、追溯当时选择、接续正确版本、预见受影响的材料？以真实任务检验，没测过就不算通过。
 
+## 记忆可以长期积累，每次工作只加载必要的信息
+
+本地工具负责定位，AI 负责理解和判断。问手册能否送印，先看最后反馈和相关决定，不必读整个项目或 Git 历史。[按任务选择读取范围](docs/guide.md)。
+
 ## 隐私边界
 
-仓库仅放通用方法、虚构示例和可选的只读检查工具。将真实档案留在另一个私有工作区，切勿提交个人记录、凭据、原始对话和审计结果。模型是否联网取决于实际客户端；本地文件不等于离线处理。此技能不提供后台监听或云同步。
+工具可按授权新建工作区、保存快照和恢复指定文档。将真实档案留在另一个私有工作区，切勿提交个人记录、凭据、原始对话和审计结果。模型是否联网取决于实际客户端；本地文件不等于离线处理。此技能不提供后台监听或云同步。
+
+## 参考与历史版本
+
+[客户端接入与六层验收](docs/guide.md) · [空白模板](templates/start.md) · [虚构示例](examples/exhibition.md) · [更新记录](CHANGELOG.md) · [MIT](LICENSE)
+
+[v1.0.0 初版](https://github.com/waynexiong95-pixel/work-memory/releases/tag/v1.0.0) 保留供旧用户兼容、对照和回退。首次体验无需先安装旧版。
