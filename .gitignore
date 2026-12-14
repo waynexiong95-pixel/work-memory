@@ -22,3 +22,9 @@
 !/skills/work-memory/references/review.md
 !/skills/work-memory/scripts/
 !/skills/work-memory/scripts/check_links.py
+!/skills/work-memory/scripts/workspace.py
+!/skills/work-memory/assets/
+!/skills/work-memory/assets/layout.json
+!/skills/work-memory/assets/demo.json
+!/skills/work-memory/references/workspace.md
+!/tests/test_workspace.py
